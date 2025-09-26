@@ -24,6 +24,8 @@ async function main() {
     });
 
     console.log("Login successful:", loginResult);
+    const clientState = client.status;
+    console.log("Client state:", clientState);
   } catch (error) {
     console.error("Error during login:", error);
   }
